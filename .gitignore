@@ -21,16 +21,12 @@ wheels/
 *.egg
 MANIFEST
 
-# Virtual Environment
+# Virtual environments
 venv/
 env/
 ENV/
 env.bak/
 venv.bak/
-
-# Jupyter Notebook
-.ipynb_checkpoints
-*.ipynb
 
 # IDE
 .vscode/
@@ -38,6 +34,28 @@ venv.bak/
 *.swp
 *.swo
 *~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data files - Exclude large files
+data/*.pdf
+data/*.csv
+data/*.xlsx
+*.log
+temp_*
+
+# Results - Keep structure but exclude large files
+results/*.png
+results/*.json
+results/*.csv
+results/*.xlsx
+results/*.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
 
 # OS
 .DS_Store
@@ -48,9 +66,30 @@ venv.bak/
 ehthumbs.db
 Thumbs.db
 
-# Project specific
-*.csv
-*.html
-*.json
-!requirements.txt
-!README.md 
+# Chrome/Selenium
+chromedriver
+geckodriver
+*.crx
+*.xpi
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Large files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# LinkedIn data (sensitive)
+linkedin_*.csv
+profile_*.csv
+*_profiles.csv
+
+# Keep data directory structure but exclude content
+data/linkedin/*.pdf
+data/viet_cr/*.pdf
+linkedin_results/
